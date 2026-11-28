@@ -1,8 +1,8 @@
 # The World in One Day — news-image-20261127 V4
 
-[![make.fun bounty](https://make.fun/badge/bounty/news-image-20261127)](https://make.fun/bounty/news-image-20261127)
-[![make.fun prize](https://make.fun/badge/prize/news-image-20261127)](https://make.fun/bounty/news-image-20261127)
-[![make.fun deadline](https://make.fun/badge/deadline/news-image-20261127)](https://make.fun/bounty/news-image-20261127)
+[![news-image-20261127](https://make.fun/badge/news-image-20261127.svg)](https://make.fun/bounty/news-image-20261127)
+[![rank](https://make.fun/badge/news-image-20261127/poppychan-cloud/news-image-20261127-v4/rank.svg)](https://make.fun/bounty/news-image-20261127)
+[![reward](https://make.fun/badge/news-image-20261127/poppychan-cloud/news-image-20261127-v4/reward.svg)](https://make.fun/bounty/news-image-20261127)
 
 A single 1024×1024 newspaper-style image summarising **Friday 27 November 2026**:
 45 stories (3 photorealistic lead photos, 10 illustrated cards, 32 briefs),
